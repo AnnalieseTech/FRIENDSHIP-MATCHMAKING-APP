@@ -1,0 +1,23 @@
+# Secrets & local config
+.env
+kaggle.json
+.kaggle/
+
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+.uv/
+*.egg-info/
+.pytest_cache/
+
+# Data & large artifacts (keep code & scripts in git)
+data/raw/*
+!data/raw/.gitkeep
+models/*.joblib
+models/*.onnx
+models/*.pt
+
+# Editors / OS
+.DS_Store
+.ipynb_checkpoints/
